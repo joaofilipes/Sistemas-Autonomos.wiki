@@ -4,19 +4,19 @@ Nesse relatório será descrito o passo a passo para a criação de um ambiente 
 
 ## 1. Rede Wireless + Câmeras
 
-### 1.1. Baixar o manual de operação dos switches, antena, módulos IP e câmeras:
+### 1.1. Baixar o manual de operação dos switches, antena, módulos IP e câmeras
 
 
 
-### 1.2. Energizar corretamente cada equipamento:
+### 1.2. Energizar corretamente cada equipamento
 
 
 
-### 1.3. Configurar rede com IP estático conforme manual do jaguar:
+### 1.3. Configurar rede com IP estático conforme manual do jaguar
 
 Para configurar IP estático será necessário baixar o programa IPUtility (http://www.intelbras.com.br/empresarial/monitoramento/softwares-aplicativos/intelbras-ip-utility).
 
-O programa funcionará da seguinte forma:
+O programa funcionará da seguinte forma
 
 
 
