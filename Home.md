@@ -4,9 +4,7 @@ Nesse relatório será descrito o passo a passo para a criação de um ambiente 
 
 ## 1. Rede Wireless + Câmeras
 
-### 1.1. Baixar o manual de operação dos switches, antena, módulos IP e câmeras
-
-
+### 1.1. Consultar o manual de operação dos switches, antena, módulos IP e câmeras para melhor entendimento dos dispositivos.
 
 ### 1.3. Configurar rede com IP estático dos dispositivos conforme manual do jaguar
 
@@ -16,7 +14,7 @@ Ao abrir o programa, a seguinte tela irá aparecer:
 
 ![iputility](https://user-images.githubusercontent.com/33531750/50047696-7d147600-0099-11e9-9834-761425d39f1e.PNG)
 
-Nela serão detectados automaticamente os dispositivos presentes na rede, assim sendo possível também definir um IP estático para esses dispositivos.
+Nela serão detectados automaticamente os dispositivos presentes na rede, assim sendo possível também definir um IP estático para esses dispositivos, simplesmente clicando com o botão direito do mouse no dispositivo e selecionando a opção de alterar o IP.
 
 ### 1.4. Testar cada câmera isoladamente
 
