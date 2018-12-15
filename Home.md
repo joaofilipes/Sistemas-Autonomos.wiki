@@ -24,21 +24,21 @@ Para testar as câmeras isoladamente é só inserir o IP que fora definido diret
 
 ### 2.1. Replicar algoritmo de Behavioral Clonning no simulador
 
-
+Para isso será necessário baixar a pasta "behavioral-cloning-one-camera"
 
 ### 2.2. Adequar rede neural para correto funcionamento com o jaguar
 
 
 
-### 2.3. Ler via rede dados de aceleração enviada a cada motor do jaguar
+### 2.3. Ler via rede dados a aceleração enviada a cada motor do jaguar
+
+No arquivo drive.py é possível realizar o controle do Jaguar para assim realizar o treinamento de movimentação do mesmo, onde ele vai captar as imagens que forem capturadas pelas câmeras e vai salvá-las na pasta "behavioral-cloning-one-camera/Data/IMG"
+
+### 2.4. Ser capaz de visualizar e salvar 15 imagens por segundo via python
 
 
 
-### 2.4. Ser capaz de vizualizar e salvar 15 imagens por segundo via python
-
-
-
-### 2.5. Criar iterface de treinamento da rede neural, salvando dados dos encoders e câmeras
+### 2.5. Criar interface de treinamento da rede neural, salvando dados dos encoders e câmeras
 
 
 
