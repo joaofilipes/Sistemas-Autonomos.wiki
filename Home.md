@@ -18,7 +18,7 @@ Para configurar IP estático será necessário baixar o programa IPUtility (http
 
 O programa funcionará da seguinte forma
 
-![](file:///D:/Jo%C3%A3o%20Felipe/Downloads/UNIFOR/2018.2/Sistemas%20Aut%C3%B4nomos/Imagens%20relat%C3%B3rio/IPUtility.PNG)
+
 
 ### 1.4. Testar cada câmera isoladamente
 
