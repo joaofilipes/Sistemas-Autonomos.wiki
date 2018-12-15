@@ -16,12 +16,15 @@ Nesse relatório será descrito o passo a passo para a criação de um ambiente 
 
 Para configurar IP estático será necessário baixar o programa IPUtility (http://www.intelbras.com.br/empresarial/monitoramento/softwares-aplicativos/intelbras-ip-utility).
 
-O programa funcionará da seguinte forma
+O programa funcionará da seguinte forma:
 
+![iputility](https://user-images.githubusercontent.com/33531750/50047696-7d147600-0099-11e9-9834-761425d39f1e.PNG)
 
+Ele detectará automaticamente os dispositivos presentes na rede, assim sendo possível também definir um IP estático para esses dispositivos.
 
 ### 1.4. Testar cada câmera isoladamente
 
+Para testar as câmeras isoladamente é só inserir o IP que fora definido diretamente no navegador que estiver sendo utilizado pelo usuário.
 
 ## 2. Behavioral Clonning
 
