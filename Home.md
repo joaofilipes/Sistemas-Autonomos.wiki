@@ -22,9 +22,9 @@ Para testar as câmeras isoladamente é só inserir o IP que fora definido diret
 
 ## 2. Behavioral Clonning
 
-### 2.1. Replicar algoritmo de Behavioral Clonning no simulador
+### 2.1. Algoritmo Behavioral Clonning
 
-Para isso será necessário baixar a pasta "behavioral-cloning-one-camera". Nessa pasta será possível ter acesso as pastas Drive.py, Model.py, Utils.py, as imagens que forem registradas pelas câmeras, as planilhas "driver_log.csv" e os modelos que serão criados. Cada uma das pastas serão devidamente explicadas.
+Baixar a pasta "behavioral-cloning-one-camera". Nessa pasta será possível ter acesso as pastas Drive.py, Model.py, Utils.py, as imagens que forem registradas pelas câmeras, as planilhas "driver_log.csv" e os modelos que serão criados. Cada uma das pastas são devidamente explicadas nos tópicos seguintes.
 
 ### 2.2. Adequar rede neural para correto funcionamento com o jaguar
 
@@ -54,7 +54,8 @@ No arquivo drive.py é possível realizar o controle do Jaguar para assim realiz
 
 ### 3.1. Modelar e treinar Rede Neural com dados do Jaguar
 
-
+Para isso será necessário abrir o Terminal e iniciar o programa drive.py, responsável pela movimentação do Jaguar.
+Em seguida deve-se abrir outro Terminal, sem fechar o anterior, nele será executado o programa Model.py, para assim o modelo de rede neural ser criado. 
 
 ### 3.2. Atuar no Jaguar através da rede neural
 
