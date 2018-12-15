@@ -1,6 +1,6 @@
 # Car Behavioral Clonning
 
-Nesse relatório será descrito o passo a passo para a criação de um ambiente de trabalho via interface ROS, utilizando o Terminal do sistema operacional Ubuntu Linux 16. 
+Nesse relatório será descrito o passo a passo para a criação de um ambiente de trabalho via interface ROS, utilizando o Terminal do sistema operacional Ubuntu Linux 16. Com esse ambiente será possível modelar e criar uma rede neural para o Jaguar, o que permitirá que o mesmo funcione de forma autônoma, sem a influência contínua de um usuário.
 
 ## 1. Rede Wireless + Câmeras
 
@@ -8,13 +8,17 @@ Nesse relatório será descrito o passo a passo para a criação de um ambiente 
 
 
 
-### 1.2. Energizar corretamente cada equipamento
+### 1.2. Energizar corretamente cada equipamento:
 
 
 
-### 1.3. Configurar rede com IP estático conforme manual do jaguar
+### 1.3. Configurar rede com IP estático conforme manual do jaguar:
 
-Para configurar IP estático será necessário baixar o 
+Para configurar IP estático será necessário baixar o programa IPUtility (http://www.intelbras.com.br/empresarial/monitoramento/softwares-aplicativos/intelbras-ip-utility).
+
+O programa funcionará da seguinte forma:
+
+
 
 ### 1.4. Testar cada câmera isoladamente
 
