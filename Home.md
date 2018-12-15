@@ -24,7 +24,7 @@ Para testar as câmeras isoladamente é só inserir o IP que fora definido diret
 
 ### 2.1. Replicar algoritmo de Behavioral Clonning no simulador
 
-Para isso será necessário baixar a pasta "behavioral-cloning-one-camera"
+Para isso será necessário baixar a pasta "behavioral-cloning-one-camera". Nessa pasta será possível ter acesso as pastas Drive.py, Model.py, Utils.py, as imagens que forem resgistradas pelas câmeras, as planilhas Driver_Log.csv e os modelos que serão criados.
 
 ### 2.2. Adequar rede neural para correto funcionamento com o jaguar
 
