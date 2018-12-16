@@ -24,9 +24,11 @@ Para testar as câmeras isoladamente é só inserir o IP que fora definido diret
 
 ### 2.1. Algoritmo Behavioral Clonning
 
-Baixar a pasta "behavioral-cloning-one-camera". Nessa pasta será possível ter acesso as pastas Drive.py, Model.py, Utils.py, as imagens que forem registradas pelas câmeras, as planilhas "driver_log.csv" e os modelos que serão criados. Cada uma das pastas são devidamente explicadas nos tópicos seguintes.
+São três programas utilizados no processo, sendo eles drive.py, programa utilizado para a conexão com o Jaguar e é utilizado para testar os modelos criados, model.py, programa onde é desenvolvido a criação da rede neural utilizada para a criação de modelos e o treinamento desses modelos para serem utilizados no simulador e utils.py, onde está localizado as funcionalidades necessárias para o projeto, como processamento da imagem e criação de pacotes de dados para treinamento dos modelos.
 
-Para acessar a pasta é necessário digitar no Terminal de comando: "cd" e arrastar a pasta para o Terminal, assim será subentendido que se está acessando a pasta "behavioral-cloning-one-camera".
+Inicialmente será necessário baixar a pasta "behavioral-cloning-one-camera", nessa pasta será possível ter acesso as pastas Drive.py, Model.py, Utils.py, as imagens que forem registradas pelas câmeras, as planilhas "driver_log.csv" e os modelos que serão criados. Cada uma das pastas são devidamente explicadas nos tópicos seguintes.
+
+Para acessar a pasta é necessário digitar no Terminal de comando: "cd" e arrastar a pasta para o Terminal, assim será entendido que se está acessando a pasta "behavioral-cloning-one-camera".
 
 Para utilizar os programas em python no Terminal, basta digitar, por exemplo: "python Model.py" ou "python Drive.py"
 
@@ -34,13 +36,16 @@ Para utilizar os programas em python no Terminal, basta digitar, por exemplo: "p
 
 No arquivo Drive.py é possível realizar o controle do Jaguar para assim realizar o treinamento de movimentação do mesmo, onde ele vai captar as imagens que forem capturadas pelas câmeras e vai salvá-las na pasta "behavioral-cloning-one-camera/Data/IMG".
 
-### 2.4. Ser capaz de visualizar e salvar uma certa quantidade de imagens por segundo, via python
+### 2.4. Ser capaz de visualizar e salvar uma certa quantidade de imagens por segundo, via python.
 
 Para visualizar as imagens das câmeras do Jaguar é necessário executar o programa Model.py
 
 ### 2.5. Criar interface de treinamento da rede neural, salvando dados dos encoders e câmeras
 
+Inicialmente se executa o arquivo Model.py, o resultado dessa execução são arquivos ".h"(hierarchical data format) numerados referentes aos melhores modelos criados.
 
+O diretório das imagens e os valores associados a elas, chamados de labels, são armazenados em um arquivo .csv, que
+é um formato de arquivo de texto que pode ser usado para trocar dados de uma planilha entre aplicativos, e será utilizado na hora da criação dos modelos.
 
 ### 2.6. Modelar e treinar Rede Neural com dados do Jaguar
 
@@ -54,8 +59,8 @@ Para visualizar as imagens das câmeras do Jaguar é necessário executar o prog
 
 ### 3.1. Modelar e treinar Rede Neural com dados do Jaguar
 
-Para isso será necessário abrir o Terminal e iniciar o programa drive.py, responsável pela movimentação do Jaguar.
-Em seguida deve-se abrir outro Terminal, sem fechar o anterior, nele será executado o programa Model.py, para assim o modelo de rede neural ser criado. 
+Para isso será necessário abrir o Terminal e iniciar o programa Drive.py, responsável pela movimentação do Jaguar.
+Em seguida deve-se abrir outro Terminal, sem fechar o anterior, nele será executado o programa Model.py, para assim o modelo de rede neural ser criado.
 
 ### 3.2. Atuar no Jaguar através da rede neural
 
