@@ -46,15 +46,6 @@ Inicialmente se executa o arquivo Model.py, o resultado dessa execução são ar
 
 O diretório das imagens e os valores associados a elas, chamados de labels, são armazenados em um arquivo .csv, que
 é um formato de arquivo de texto que pode ser usado para trocar dados de uma planilha entre aplicativos, e será utilizado na hora da criação dos modelos.
-
-### 2.6. Modelar e treinar Rede Neural com dados do Jaguar
-
-
-
-### 2.7. Atuar no Jaguar
-
-
-
 ## 3. Adequar rede neural para correto funcionamento com o jaguar
 
 ### 3.1. Modelar e treinar Rede Neural com dados do Jaguar
