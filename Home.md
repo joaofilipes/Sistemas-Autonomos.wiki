@@ -6,7 +6,7 @@ Nesse relatório será descrito o passo a passo para a criação de um ambiente 
 
 ### 1.1. Consultar o manual de operação dos switches, antena, módulos IP e câmeras para melhor entendimento dos dispositivos.
 
-### 1.3. Configurar rede com IP estático dos dispositivos conforme manual do jaguar
+### 1.2. Configurar rede com IP estático dos dispositivos conforme manual do jaguar
 
 Para configurar IP estático será necessário baixar o programa IPUtility (http://www.intelbras.com.br/empresarial/monitoramento/softwares-aplicativos/intelbras-ip-utility).
 
