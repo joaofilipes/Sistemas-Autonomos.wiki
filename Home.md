@@ -6,7 +6,7 @@ Nesse relatório será descrito o passo a passo para a criação de um ambiente 
 
 ### 1.1. Consultar o manual de operação dos switches, antena, módulos IP e câmeras para melhor entendimento dos dispositivos.
 
-### 1.2. Configurar rede com IP estático dos dispositivos conforme manual do jaguar
+### 1.3. Configurar rede com IP estático dos dispositivos conforme manual do jaguar
 
 Para configurar IP estático será necessário baixar o programa IPUtility (http://www.intelbras.com.br/empresarial/monitoramento/softwares-aplicativos/intelbras-ip-utility).
 
@@ -16,7 +16,7 @@ Ao abrir o programa, a seguinte tela irá aparecer:
 
 Nela serão detectados automaticamente os dispositivos presentes na rede, assim sendo possível também definir um IP estático para esses dispositivos, simplesmente clicando com o botão direito do mouse no dispositivo e selecionando a opção de alterar o IP.
 
-### 1.3. Testar cada câmera isoladamente
+### 1.4. Testar cada câmera isoladamente
 
 Para testar as câmeras isoladamente é só inserir o IP que fora definido diretamente no navegador que estiver sendo utilizado pelo usuário.
 
@@ -26,13 +26,11 @@ Para testar as câmeras isoladamente é só inserir o IP que fora definido diret
 
 Baixar a pasta "behavioral-cloning-one-camera". Nessa pasta será possível ter acesso as pastas Drive.py, Model.py, Utils.py, as imagens que forem registradas pelas câmeras, as planilhas "driver_log.csv" e os modelos que serão criados. Cada uma das pastas são devidamente explicadas nos tópicos seguintes.
 
-### 2.2. Adequar rede neural para correto funcionamento com o jaguar
+Para utilizar os programas em python no Terminal, basta digitar por exemplo: "python Model.py" ou "python Drive.py"
 
+### 2.3. Ler via rede dados a aceleração enviada a cada motor do Jaguar (Drive.py)
 
-
-### 2.3. Ler via rede dados a aceleração enviada a cada motor do jaguar
-
-No arquivo drive.py é possível realizar o controle do Jaguar para assim realizar o treinamento de movimentação do mesmo, onde ele vai captar as imagens que forem capturadas pelas câmeras e vai salvá-las na pasta "behavioral-cloning-one-camera/Data/IMG"
+No arquivo Drive.py é possível realizar o controle do Jaguar para assim realizar o treinamento de movimentação do mesmo, onde ele vai captar as imagens que forem capturadas pelas câmeras e vai salvá-las na pasta "behavioral-cloning-one-camera/Data/IMG"
 
 ### 2.4. Ser capaz de visualizar e salvar 15 imagens por segundo via python
 
