@@ -16,7 +16,7 @@ Ao abrir o programa, a seguinte tela irá aparecer:
 
 Nela serão detectados automaticamente os dispositivos presentes na rede, assim sendo possível também definir um IP estático para esses dispositivos, simplesmente clicando com o botão direito do mouse no dispositivo e selecionando a opção de alterar o IP.
 
-### 1.4. Testar cada câmera isoladamente
+### 1.3. Testar cada câmera isoladamente
 
 Para testar as câmeras isoladamente é só inserir o IP que fora definido diretamente no navegador que estiver sendo utilizado pelo usuário.
 
@@ -28,7 +28,7 @@ Baixar a pasta "behavioral-cloning-one-camera". Nessa pasta será possível ter 
 
 Para utilizar os programas em python no Terminal, basta digitar por exemplo: "python Model.py" ou "python Drive.py"
 
-### 2.3. Ler via rede dados a aceleração enviada a cada motor do Jaguar (Drive.py)
+### 2.2. Ler via rede dados a aceleração enviada a cada motor do Jaguar (Drive.py)
 
 No arquivo Drive.py é possível realizar o controle do Jaguar para assim realizar o treinamento de movimentação do mesmo, onde ele vai captar as imagens que forem capturadas pelas câmeras e vai salvá-las na pasta "behavioral-cloning-one-camera/Data/IMG"
 
