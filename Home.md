@@ -1,10 +1,12 @@
 # Car Behavioral Clonning
 
-Nesse relatório será descrito o passo a passo para a criação de um ambiente de trabalho via interface ROS, utilizando o Terminal do sistema operacional Ubuntu Linux 16. Com esse ambiente será possível modelar e criar uma rede neural para o Jaguar utilizando as câmeras presentes, o que permitirá que o mesmo funcione de forma autônoma, sem a influência contínua de um usuário.
+Nesse relatório será descrito o passo a passo para a criação de um ambiente de trabalho via interface ROS, utilizando o Terminal do sistema operacional Ubuntu Linux 16. Com esse ambiente será possível modelar e criar uma rede neural para atuar no Jaguar utilizando as câmeras presentes nele, o que permitirá que o mesmo funcione de forma autônoma, sem a influência contínua de um usuário.
 
 ## 1. Rede Wireless + Câmeras
 
 ### 1.1. Consultar o manual de operação dos switches, antena, módulos IP e câmeras para melhor entendimento dos dispositivos.
+
+Os dispositivos foram estudados e, através dos manuais, foi possível visualizar os parâmetros necessários para a configuração dos dispositivos, assim como para entender como que eles funcionam e interagem entre si.
 
 ### 1.2. Configurar rede com IP estático dos dispositivos conforme manual do jaguar
 
@@ -46,13 +48,16 @@ Inicialmente se executa o arquivo Model.py, o resultado dessa execução são ar
 
 O diretório das imagens e os valores associados a elas, chamados de labels, são armazenados em um arquivo .csv, que
 é um formato de arquivo de texto que pode ser usado para trocar dados de uma planilha entre aplicativos, e será utilizado na hora da criação dos modelos.
+
 ## 3. Adequar rede neural para correto funcionamento com o jaguar
 
 ### 3.1. Modelar e treinar Rede Neural com dados do Jaguar
 
-Para isso será necessário abrir o Terminal e iniciar o programa Drive.py, responsável pela movimentação do Jaguar.
-Em seguida deve-se abrir outro Terminal, sem fechar o anterior, nele será executado o programa Model.py, para assim o modelo de rede neural ser criado.
+Para isso foi necessário abrir o Terminal e iniciar o programa Drive.py, responsável pela movimentação do Jaguar.
+Em seguida inicializou-se outro Terminal, sem fechar o anterior, nele foi executado o programa Model.py, para assim o modelo de rede neural ser criado.
 
 ### 3.2. Atuar no Jaguar através da rede neural
+
+Para atuar no Jaguar foi necessário inicializar o ROS Kinetic
 
 
