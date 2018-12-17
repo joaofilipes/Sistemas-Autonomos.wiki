@@ -26,13 +26,13 @@ Para testar as câmeras isoladamente é só inserir o IP que fora definido diret
 
 ### 2.1. Algoritmo Behavioral Clonning
 
-São três programas utilizados no processo, sendo eles drive.py, programa utilizado para a conexão com o Jaguar e é utilizado para testar os modelos criados, model.py, programa onde é desenvolvido a criação da rede neural utilizada para a criação de modelos e o treinamento desses modelos para serem utilizados no Jaguar. Programa utils.py: onde está localizado as funcionalidades necessárias para o projeto, como processamento da imagem e criação de pacotes de dados para treinamento dos modelos.
+São três programas utilizados no processo. Drive.py: programa utilizado para a conexão com o Jaguar e é utilizado para testar os modelos criados. Model.py: programa onde é desenvolvido a criação da rede neural utilizada para a criação de modelos e o treinamento desses modelos para serem utilizados no Jaguar. Utils.py: onde está localizado as funcionalidades necessárias para o projeto, como processamento da imagem e criação de pacotes de dados para treinamento dos modelos.
 
 Inicialmente será necessário baixar a pasta "behavioral-cloning-one-camera", nessa pasta será possível ter acesso as pastas Drive.py, Model.py, Utils.py, as imagens que forem registradas pelas câmeras, as planilhas "driver_log.csv" e os modelos que serão criados. Cada uma das pastas são devidamente explicadas nos tópicos seguintes.
 
 Para acessar a pasta é necessário digitar no Terminal de comando: "cd" e arrastar a pasta para o Terminal, assim será entendido que se está acessando a pasta "behavioral-cloning-one-camera".
 
-Para utilizar os programas em python no Terminal, basta digitar, por exemplo: "python Model.py" ou "python Drive.py"
+Para executar os programas em python no Terminal, basta digitar, por exemplo: "python Model.py" ou "python Drive.py"
 
 ### 2.2. Ler via rede dados a aceleração enviada a cada motor do Jaguar (Drive.py)
 
@@ -40,7 +40,7 @@ No arquivo Drive.py é possível realizar o controle do Jaguar para assim realiz
 
 ### 2.4. Ser capaz de visualizar e salvar uma certa quantidade de imagens por segundo, via python.
 
-Para visualizar as imagens das câmeras do Jaguar é necessário executar o programa Model.py
+Para visualizar as imagens das câmeras do Jaguar é necessário executar o programa Model.py.
 
 ### 2.5. Criar interface de treinamento da rede neural, salvando dados dos encoders e câmeras
 
