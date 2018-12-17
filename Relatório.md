@@ -1,6 +1,6 @@
 # Car Behavioral Clonning
 
-Nesse relatório será descrito o passo a passo para a criação de um ambiente de trabalho via interface ROS, utilizando o Terminal do sistema operacional Ubuntu Linux 16. Com esse ambiente será possível modelar e criar uma rede neural para atuar no Jaguar utilizando as câmeras presentes nele, o que permitirá que o mesmo funcione de forma autônoma, sem a influência contínua de um usuário.
+Nesse relatório será descrito o passo a passo para a criação de um ambiente de trabalho em uma interface ROS, utilizando o Terminal do sistema operacional Ubuntu Linux 16. Com esse ambiente será possível modelar e criar uma rede neural para atuar no Jaguar utilizando as câmeras presentes nele, o que permitirá que o mesmo funcione de forma autônoma, sem a influência contínua de um usuário.
 
 ## 1. Rede Wireless + Câmeras
 
@@ -22,9 +22,9 @@ Nela serão detectados automaticamente os dispositivos presentes na rede, assim 
 
 Para testar as câmeras isoladamente é só inserir o IP que fora definido diretamente no navegador que estiver sendo utilizado pelo usuário.
 
-## 2. Behavioral Clonning
+## 2. Behavioral Cloning
 
-### 2.1. Algoritmo Behavioral Clonning
+### 2.1. Algoritmo Behavioral Cloning
 
 São três programas utilizados no processo. Drive.py: programa utilizado para a conexão com o Jaguar e é utilizado para testar os modelos criados. Model.py: programa onde é desenvolvido a criação da rede neural utilizada para a criação de modelos e o treinamento desses modelos para serem utilizados no Jaguar. Utils.py: onde está localizado as funcionalidades necessárias para o projeto, como processamento da imagem e criação de pacotes de dados para treinamento dos modelos.
 
