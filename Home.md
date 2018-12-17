@@ -6,7 +6,7 @@ Nesse relatório será descrito o passo a passo para a criação de um ambiente 
 
 ### 1.1. Consultar o manual de operação dos switches, antena, módulos IP e câmeras para melhor entendimento dos dispositivos.
 
-Os dispositivos foram estudados e, através dos manuais, foi possível visualizar os parâmetros necessários para a configuração dos dispositivos, assim como para entender como que eles funcionam e interagem entre si.
+Os dispositivos foram estudados e, através dos manuais, foi possível visualizar os parâmetros necessários para a configuração dos dispositivos, assim como para entender como que eles funcionam e interagem entre si. Todos os manuais necessários estão em "code" nesse relatório.
 
 ### 1.2. Configurar rede com IP estático dos dispositivos conforme manual do jaguar
 
@@ -21,6 +21,8 @@ Nela serão detectados automaticamente os dispositivos presentes na rede, assim 
 ### 1.3. Testar cada câmera isoladamente
 
 Para testar as câmeras isoladamente é só inserir o IP que fora definido diretamente no navegador que estiver sendo utilizado pelo usuário.
+
+
 
 ## 2. Behavioral Clonning
 
