@@ -28,13 +28,15 @@ Para testar as câmeras isoladamente é só inserir o IP que fora definido diret
 
 São três programas utilizados no processo. Drive.py: programa utilizado para a conexão com o Jaguar e é utilizado para testar os modelos criados. Model.py: programa onde é desenvolvido a criação da rede neural utilizada para a criação de modelos e o treinamento desses modelos para serem utilizados no Jaguar. Utils.py: onde está localizado as funcionalidades necessárias para o projeto, como processamento da imagem e criação de pacotes de dados para treinamento dos modelos.
 
-Inicialmente será necessário baixar a pasta "behavioral-cloning-one-camera", nessa pasta será possível ter acesso as pastas Drive.py, Model.py, Utils.py, as imagens que forem registradas pelas câmeras, as planilhas "driver_log.csv" e os modelos que serão criados. Cada uma das pastas são devidamente explicadas nos tópicos seguintes.
+Inicialmente foi necessário baixar a pasta "behavioral-cloning-one-camera", nessa pasta é possível ter acesso aos programas Drive.py, Model.py, Utils.py, as imagens que foram registradas pelas câmeras do Jaguar, as planilhas "driver_log.csv" e os modelos que serão criados. Cada uma das pastas são devidamente explicadas nos tópicos seguintes.
 
-Para acessar a pasta é necessário digitar no Terminal de comando: "cd" e arrastar a pasta para o Terminal, assim será entendido que se está acessando a pasta "behavioral-cloning-one-camera".
+Para acessar a pasta "behavioral-cloning-one-camera" é necessário digitar no Terminal de comando: "cd" e arrastar a pasta para o Terminal, assim será entendido que se está acessando a pasta "behavioral-cloning-one-camera".
 
-Para executar os programas em python no Terminal, basta digitar, por exemplo: "python Model.py" ou "python Drive.py"
+Obs.: Para executar os programas em python no Terminal, basta digitar, por exemplo: "python Model.py" ou "python Drive.py"
 
-Durante a execução de alguns programas, foram requisitadas algumas bibliotecas, portanto foi necessário instalá-las para que o programa pudesse ser executado corretamente.
+Durante a execução de alguns programas, foram requisitadas algumas bibliotecas, portanto foi necessário instalá-las para que o programa pudesse ser executado corretamente. As bibliotecas requisitadas foram: Pandas, Numpy, Sklern, Keras, Utils, argparse, os.
+
+Obs.: Para instalar as bibliotecas solicitadas, basta digitar: ""
 
 ### 2.2. Ler via rede de dados a aceleração enviada a cada motor do Jaguar (Drive.py)
 
