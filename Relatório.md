@@ -22,8 +22,6 @@ Nela serão detectados automaticamente os dispositivos presentes na rede, assim 
 
 Para testar as câmeras isoladamente é só inserir o IP que fora definido diretamente no navegador que estiver sendo utilizado pelo usuário.
 
-
-
 ## 2. Behavioral Clonning
 
 ### 2.1. Algoritmo Behavioral Clonning
@@ -36,7 +34,9 @@ Para acessar a pasta é necessário digitar no Terminal de comando: "cd" e arras
 
 Para executar os programas em python no Terminal, basta digitar, por exemplo: "python Model.py" ou "python Drive.py"
 
-### 2.2. Ler via rede dados a aceleração enviada a cada motor do Jaguar (Drive.py)
+Durante a execução de alguns programas, foram requisitadas algumas bibliotecas, portanto foi necessário instalá-las para que o programa pudesse ser executado corretamente.
+
+### 2.2. Ler via rede de dados a aceleração enviada a cada motor do Jaguar (Drive.py)
 
 No arquivo Drive.py é possível realizar o controle do Jaguar para assim realizar o treinamento de movimentação do mesmo, onde ele vai captar as imagens que forem capturadas pelas câmeras e vai salvá-las na pasta "behavioral-cloning-one-camera/Data/IMG".
 
